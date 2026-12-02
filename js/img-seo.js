@@ -663,17 +663,17 @@ const AUREVIA_IMG_SEO = {
   },
   "celebracion-familiares-01.jpg": {
     "alt": {
-      "es": "Familia celebrando junta durante un viaje por los Andes",
-      "en": "Family celebrating together on a trip through the Andes",
-      "fr": "Famille faisant la fête ensemble lors d'un voyage dans les Andes"
+      "es": "Salón privado con mesa larga de mantel rojo y camino de tela andina, copas servidas, techo de ondas iluminadas y un tapiz bordado al fondo",
+      "en": "Private dining room with a long red-clothed table and Andean textile runner, set glasses, a lit wave ceiling and an embroidered tapestry behind",
+      "fr": "Salon privé avec une longue table nappée de rouge et un chemin de table en tissu andin, verres dressés, plafond en vagues lumineuses et tapisserie brodée au fond"
     },
     "title": {
-      "es": "Celebraciones familiares",
-      "en": "Family celebrations",
-      "fr": "Fêtes de famille"
+      "es": "Celebraciones en la Sala Panaka",
+      "en": "Celebrations in the Panaka room",
+      "fr": "Célébrations dans la salle Panaka"
     },
-    "w": 1600,
-    "h": 900
+    "w": 1300,
+    "h": 731
   },
   "destino-cusco-ciudad-03.jpg": {
     "alt": {

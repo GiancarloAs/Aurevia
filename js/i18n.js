@@ -11,7 +11,7 @@ const UI_STRINGS = {
   es: {
     cel_aniversarios_desc: "Sala Galería: un espacio elegante en Cusco para cenas de aniversario, cenas de ensayo o celebraciones en grupo, de 28 a 130 personas.",
     cel_retiros_desc: "Salas de reuniones y espacios al aire libre para equipos que quieren trabajar y desconectarse en los Andes.",
-    cel_familiares_desc: "Cumpleaños, reencuentros y fechas especiales en familia, con la logística resuelta de principio a fin.",
+    cel_familiares_desc: "Sala Panaka: un salón de diseño único en Cusco para fiestas privadas, cumpleaños y reuniones familiares.",
     trust_1: "Guías certificados y transporte verificado",
     trust_2: "Un solo contacto de principio a fin",
     trust_3: "Alianzas directas con hoteles y comunidades",
@@ -153,7 +153,7 @@ const UI_STRINGS = {
   en: {
     cel_aniversarios_desc: "The Galería room: an elegant space in Cusco for anniversary dinners, rehearsal dinners or group celebrations, for 28 to 130 guests.",
     cel_retiros_desc: "Meeting rooms and open-air spaces for teams who want to work and unwind in the Andes.",
-    cel_familiares_desc: "Birthdays, reunions and special family occasions, with the logistics handled from start to finish.",
+    cel_familiares_desc: "The Panaka room: a uniquely designed space in Cusco for private parties, birthdays and family gatherings.",
     trust_1: "Certified guides and verified transport",
     trust_2: "A single point of contact from start to finish",
     trust_3: "Direct partnerships with hotels and communities",
@@ -295,7 +295,7 @@ const UI_STRINGS = {
   fr: {
     cel_aniversarios_desc: "La salle Galería : un espace élégant à Cusco pour les dîners d'anniversaire, les dîners de répétition ou les célébrations en groupe, de 28 à 130 personnes.",
     cel_retiros_desc: "Salles de réunion et espaces en plein air pour les équipes qui veulent travailler et décrocher dans les Andes.",
-    cel_familiares_desc: "Anniversaires, retrouvailles et dates spéciales en famille, avec une logistique prise en charge de A à Z.",
+    cel_familiares_desc: "La salle Panaka : un salon au design unique à Cusco pour les fêtes privées, les anniversaires et les réunions de famille.",
     trust_1: "Guides certifiés et transport vérifié",
     trust_2: "Un interlocuteur unique du début à la fin",
     trust_3: "Partenariats directs avec hôtels et communautés",

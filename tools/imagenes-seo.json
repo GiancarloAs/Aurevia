@@ -1278,29 +1278,34 @@
   },
   {
     "file": "celebracion-familiares-01.jpg",
-    "w": 1600,
-    "h": 900,
+    "w": 1300,
+    "h": 731,
     "title": {
-      "es": "Celebraciones familiares",
-      "en": "Family celebrations",
-      "fr": "Fêtes de famille"
+      "es": "Celebraciones en la Sala Panaka",
+      "en": "Celebrations in the Panaka room",
+      "fr": "Célébrations dans la salle Panaka"
     },
     "alt": {
-      "es": "Familia celebrando junta durante un viaje por los Andes",
-      "en": "Family celebrating together on a trip through the Andes",
-      "fr": "Famille faisant la fête ensemble lors d'un voyage dans les Andes"
+      "es": "Salón privado con mesa larga de mantel rojo y camino de tela andina, copas servidas, techo de ondas iluminadas y un tapiz bordado al fondo",
+      "en": "Private dining room with a long red-clothed table and Andean textile runner, set glasses, a lit wave ceiling and an embroidered tapestry behind",
+      "fr": "Salon privé avec une longue table nappée de rouge et un chemin de table en tissu andin, verres dressés, plafond en vagues lumineuses et tapisserie brodée au fond"
     },
-    "description": "Celebración familiar en Cusco y el Valle Sagrado.",
+    "description": "Sala Panaka para fiestas privadas y celebraciones familiares, Cusco, Perú.",
     "keywords": [
-      "viaje en familia",
-      "celebración familiar",
-      "Cusco",
-      "family travel Peru"
+      "fiesta privada Cusco",
+      "celebración familiar Cusco",
+      "cumpleaños en Cusco",
+      "eventos en Cusco",
+      "Sala Panaka"
     ],
-    "brief": "Horizontal 16:9: familia multigeneracional en paisaje andino, ambiente cálido.",
+    "brief": "Foto enviada por el cliente (dic. 2026).",
     "avoid": "Menores identificables sin autorización: prioriza fotos de espaldas o de lejos.",
-    "source_hint": "Unsplash / Pexels / Wikimedia Commons (licencia libre)",
-    "credit": ""
+    "source_hint": "Sala Panaka, Cusco",
+    "credit": "Foto de la Sala Panaka (JW Marriott El Convento Cusco) enviada por el cliente — permiso de uso por confirmar",
+    "focus": [
+      0.5,
+      0.62
+    ]
   },
   {
     "file": "destino-cusco-ciudad-03.jpg",
