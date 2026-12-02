@@ -140,6 +140,7 @@ function orgNode(lang){
       { "@type": "Place", name: "Cusco" }, { "@type": "Place", name: pickL({ es: "Valle Sagrado", en: "Sacred Valley", fr: "Vallée Sacrée" }, lang) },
       { "@type": "Place", name: "Machu Picchu" }
     ],
+    sameAs: ["https://www.instagram.com/aurevia_luxurytravel/"],
     knowsLanguage: ["es", "en", "fr"],
     contactPoint: [{ "@type": "ContactPoint", contactType: "customer service", email: "concierge@aurevia-luxury.com",
       telephone: "+51978276600", availableLanguage: ["Spanish", "English", "French"] }]

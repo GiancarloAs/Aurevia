@@ -72,6 +72,9 @@
      "name": "Machu Picchu"
     }
    ],
+   "sameAs": [
+    "https://www.instagram.com/aurevia_luxurytravel/"
+   ],
    "knowsLanguage": [
     "es",
     "en",
@@ -554,10 +557,7 @@
           <li><span data-i18n="footer_location">Cusco, Peru</span></li>
         </ul>
         <div class="social-row">
-          <a href="#" aria-label="Facebook" class="ic-facebook"></a>
-          <a href="#" aria-label="Instagram" class="ic-instagram"></a>
-          <a href="#" aria-label="TikTok" class="ic-tiktok"></a>
-          <a href="#" aria-label="Snapchat" class="ic-snapchat"></a>
+          <a href="https://www.instagram.com/aurevia_luxurytravel/" target="_blank" rel="noopener me" aria-label="Instagram @aurevia_luxurytravel" class="ic-instagram"></a>
         </div>
 
         <p class="form-note" style="margin-top:2rem" data-i18n="whatsapp_cta">Would rather skip the form? Message us directly on WhatsApp.</p>
@@ -684,10 +684,7 @@
       <div>
         <h4 data-i18n="footer_seguenos">Follow us</h4>
         <ul>
-          <li><a href="#">Instagram</a></li>
-          <li><a href="#">Facebook</a></li>
-          <li><a href="#">TikTok</a></li>
-          <li><a href="#">Snapchat</a></li>
+          <li><a href="https://www.instagram.com/aurevia_luxurytravel/" target="_blank" rel="noopener me">Instagram</a></li>
         </ul>
       </div>
     </div>
@@ -716,10 +713,7 @@
     const svg = [ICONS.mail, ICONS.phone, ICONS.pin][i];
     li.insertAdjacentHTML("afterbegin", svg);
   });
-  document.querySelector(".ic-facebook").innerHTML = ICONS.facebook;
-  document.querySelector(".ic-instagram").innerHTML = ICONS.instagram;
-  document.querySelector(".ic-tiktok").innerHTML = ICONS.tiktok;
-  document.querySelector(".ic-snapchat").innerHTML = ICONS.snapchat;
+  document.querySelectorAll(".ic-instagram").forEach(el => { el.innerHTML = ICONS.instagram; });
 </script>
 </body>
 </html>
