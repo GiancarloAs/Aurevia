@@ -1220,30 +1220,34 @@
   },
   {
     "file": "celebracion-aniversarios-01.jpg",
-    "w": 1600,
-    "h": 900,
+    "w": 1300,
+    "h": 731,
     "title": {
-      "es": "Aniversarios",
-      "en": "Anniversaries",
-      "fr": "Anniversaires"
+      "es": "Aniversarios en la Sala Galería",
+      "en": "Anniversaries in the Galería room",
+      "fr": "Anniversaires dans la salle Galería"
     },
     "alt": {
-      "es": "Pareja celebrando un aniversario con cena privada en un entorno andino",
-      "en": "Couple celebrating an anniversary with a private dinner in an Andean setting",
-      "fr": "Couple célébrant un anniversaire avec un dîner privé dans un cadre andin"
+      "es": "Mesa larga decorada con flores, velas, pan y una torta de frutos rojos bajo una galería de arcos de piedra en Cusco",
+      "en": "Long table decorated with flowers, candles, bread and a berry cake beneath a gallery of stone arches in Cusco",
+      "fr": "Longue table décorée de fleurs, de bougies, de pain et d'un gâteau aux fruits rouges sous une galerie d'arcades en pierre à Cusco"
     },
-    "description": "Celebración de aniversario en Cusco y el Valle Sagrado.",
+    "description": "Sala Galería para celebraciones y cenas en grupo, Cusco, Perú.",
     "keywords": [
-      "aniversario",
-      "viaje romántico",
-      "Cusco",
-      "cena privada",
-      "romantic trip Peru"
+      "aniversario Cusco",
+      "celebración en Cusco",
+      "cena de ensayo Cusco",
+      "eventos en Cusco",
+      "Sala Galería"
     ],
-    "brief": "Horizontal 16:9: cena privada para dos con velas y paisaje.",
+    "brief": "Foto enviada por el cliente (dic. 2026).",
     "avoid": "Rostros sin model release; poses forzadas de stock.",
-    "source_hint": "Unsplash / Pexels / Wikimedia Commons (licencia libre)",
-    "credit": ""
+    "source_hint": "Sala Galería, Cusco",
+    "credit": "Foto de la Sala Galería (JW Marriott El Convento Cusco) enviada por el cliente — permiso de uso por confirmar",
+    "focus": [
+      0.5,
+      0.6
+    ]
   },
   {
     "file": "celebracion-retiros-empresa-01.jpg",

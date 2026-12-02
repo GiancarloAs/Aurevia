@@ -39,7 +39,7 @@
 | aliado-tren-01.jpg | PENDIENTE |
 | aliado-tren-02.jpg | PENDIENTE |
 | aliado-tren-03.jpg | PENDIENTE |
-| celebracion-aniversarios-01.jpg | PENDIENTE |
+| celebracion-aniversarios-01.jpg | Foto de la Sala Galería (JW Marriott El Convento Cusco) enviada por el cliente — permiso de uso por confirmar |
 | celebracion-retiros-empresa-01.jpg | PENDIENTE |
 | celebracion-familiares-01.jpg | PENDIENTE |
 | destino-cusco-ciudad-03.jpg | Autor por confirmar (foto enviada por el cliente) |

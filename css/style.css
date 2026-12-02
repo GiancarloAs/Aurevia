@@ -687,3 +687,12 @@ section{ padding-block:clamp(3.5rem, 7vw, 6.5rem); position:relative; }
 /* la animación arranca cuando el bloque entra en pantalla (clase is-in de las animaciones de entrada) */
 .trust-visual.reveal:not(.is-in) .tv-draw,
 .trust-visual.reveal:not(.is-in) .tv-points li{ animation-play-state:paused; }
+
+/* Carrusel de celebraciones: título + descripción corta */
+.cc-slide figcaption strong{ display:block; font-weight:inherit; }
+.cc-slide figcaption .cc-desc{
+  display:block; max-width:62ch; margin-top:.45rem; font-family:var(--f-body);
+  font-size:clamp(.78rem, .72rem + .3vw, .95rem); line-height:1.5; letter-spacing:0; color:rgba(255,255,255,.88);
+}
+.cc-slide figcaption{ background:linear-gradient(to top, rgba(0,0,0,.78), rgba(0,0,0,.35) 60%, rgba(0,0,0,0)); }
+@media (max-width: 720px){ .cc-slide figcaption .cc-desc{ font-size:.76rem; } }

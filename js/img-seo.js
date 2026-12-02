@@ -635,17 +635,17 @@ const AUREVIA_IMG_SEO = {
   },
   "celebracion-aniversarios-01.jpg": {
     "alt": {
-      "es": "Pareja celebrando un aniversario con cena privada en un entorno andino",
-      "en": "Couple celebrating an anniversary with a private dinner in an Andean setting",
-      "fr": "Couple célébrant un anniversaire avec un dîner privé dans un cadre andin"
+      "es": "Mesa larga decorada con flores, velas, pan y una torta de frutos rojos bajo una galería de arcos de piedra en Cusco",
+      "en": "Long table decorated with flowers, candles, bread and a berry cake beneath a gallery of stone arches in Cusco",
+      "fr": "Longue table décorée de fleurs, de bougies, de pain et d'un gâteau aux fruits rouges sous une galerie d'arcades en pierre à Cusco"
     },
     "title": {
-      "es": "Aniversarios",
-      "en": "Anniversaries",
-      "fr": "Anniversaires"
+      "es": "Aniversarios en la Sala Galería",
+      "en": "Anniversaries in the Galería room",
+      "fr": "Anniversaires dans la salle Galería"
     },
-    "w": 1600,
-    "h": 900
+    "w": 1300,
+    "h": 731
   },
   "celebracion-retiros-empresa-01.jpg": {
     "alt": {
