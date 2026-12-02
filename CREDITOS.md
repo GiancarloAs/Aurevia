@@ -56,7 +56,7 @@
 | experiencia-cusco-a-la-mesa-02.jpg | Autor por confirmar (foto enviada por el cliente) |
 | aliado-tren-04.jpg | Foto de PeruRail enviada por el cliente — permiso de uso por confirmar con el aliado |
 | aliado-tren-05.jpg | Foto de Inca Rail enviada por el cliente — permiso de uso por confirmar con el aliado |
-| aliado-tren-06.jpg | PENDIENTE |
+| aliado-tren-06.jpg | Foto de Inca Rail enviada por el cliente — permiso de uso por confirmar con el aliado |
 | aliado-tren-07.jpg | Foto de Inca Rail enviada por el cliente — permiso de uso por confirmar con el aliado |
 | experiencia-cusco-a-la-mesa-03.jpg | Autor por confirmar (foto enviada por el cliente) |
 | experiencia-cusco-a-la-mesa-04.jpg | Autor por confirmar (foto enviada por el cliente) |

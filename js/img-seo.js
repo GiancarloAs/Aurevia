@@ -923,17 +923,17 @@ const AUREVIA_IMG_SEO = {
   },
   "aliado-tren-06.jpg": {
     "alt": {
-      "es": "Tren The Prime de Inca Rail en el Valle Sagrado",
-      "en": "Inca Rail The Prime train in the Sacred Valley",
-      "fr": "Train Inca Rail The Prime dans la Vallée Sacrée"
+      "es": "Dos viajeras brindando en una mesa con mantel blanco junto a la ventana del tren Inca Rail The Prime, con ventanas en el techo y el Valle Sagrado afuera",
+      "en": "Two travelers toasting at a white-clothed table by the window of the Inca Rail The Prime train, with roof windows and the Sacred Valley outside",
+      "fr": "Deux voyageuses trinquant à une table nappée de blanc près de la fenêtre du train Inca Rail The Prime, avec fenêtres de toit et la Vallée Sacrée dehors"
     },
     "title": {
       "es": "Inca Rail The Prime",
       "en": "Inca Rail The Prime",
       "fr": "Inca Rail The Prime"
     },
-    "w": 600,
-    "h": 600
+    "w": 288,
+    "h": 288
   },
   "aliado-tren-07.jpg": {
     "alt": {

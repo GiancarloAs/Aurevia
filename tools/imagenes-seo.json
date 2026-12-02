@@ -1758,28 +1758,33 @@
   },
   {
     "file": "aliado-tren-06.jpg",
-    "w": 600,
-    "h": 600,
+    "w": 288,
+    "h": 288,
     "title": {
       "es": "Inca Rail The Prime",
       "en": "Inca Rail The Prime",
       "fr": "Inca Rail The Prime"
     },
     "alt": {
-      "es": "Tren The Prime de Inca Rail en el Valle Sagrado",
-      "en": "Inca Rail The Prime train in the Sacred Valley",
-      "fr": "Train Inca Rail The Prime dans la Vallée Sacrée"
+      "es": "Dos viajeras brindando en una mesa con mantel blanco junto a la ventana del tren Inca Rail The Prime, con ventanas en el techo y el Valle Sagrado afuera",
+      "en": "Two travelers toasting at a white-clothed table by the window of the Inca Rail The Prime train, with roof windows and the Sacred Valley outside",
+      "fr": "Deux voyageuses trinquant à une table nappée de blanc près de la fenêtre du train Inca Rail The Prime, avec fenêtres de toit et la Vallée Sacrée dehors"
     },
-    "description": "Tren aliado Inca Rail The Prime, Cusco, Perú.",
+    "description": "Tren aliado Inca Rail The Prime, Ollantaytambo – Machu Picchu, Perú.",
     "keywords": [
-      "Inca Rail",
-      "The Prime",
-      "tren Machu Picchu"
+      "Inca Rail The Prime",
+      "tren a Machu Picchu",
+      "tren premium Machu Picchu",
+      "Ollantaytambo"
     ],
-    "brief": "Foto oficial del tren (press kit). Cuadrada 1:1.",
+    "brief": "Foto enviada por el cliente (dic. 2026).",
     "avoid": "Solo material autorizado del aliado.",
-    "source_hint": "Press kit de Inca Rail (solicitar permiso por escrito)",
-    "credit": ""
+    "source_hint": "Inca Rail",
+    "credit": "Foto de Inca Rail enviada por el cliente — permiso de uso por confirmar con el aliado",
+    "focus": [
+      0.5,
+      0.5
+    ]
   },
   {
     "file": "aliado-tren-07.jpg",
