@@ -649,3 +649,7 @@ section{ padding-block:clamp(3.5rem, 7vw, 6.5rem); position:relative; }
   .nav-toggle{ display:flex; }
   .header-actions .btn{ display:none; }
 }
+
+/* Aliados con segunda foto: aparece suavemente al pasar el cursor por la tarjeta */
+.card-media .ally-alt{ position:absolute; inset:0; opacity:0; transition:opacity .6s var(--ease-out), transform 1.2s var(--ease-out); }
+@media (hover:hover){ .ally-card:hover .card-media .ally-alt{ opacity:1; } }

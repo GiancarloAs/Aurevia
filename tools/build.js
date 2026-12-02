@@ -161,7 +161,7 @@ function itemsFor(page, lang){
     ...(e.ruta ? { itinerary: { "@type": "ItemList", itemListElement: pickL(e.ruta, lang).split(" · ").map((n, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "Place", name: n } })) } } : {})
   }));
   if (page.file === "aliados.html") return DATA.aliados.map(a => a.categoria === "hotel" ? {
-    "@type": "Hotel", "@id": url + "#" + a.id, name: a.nombre, description: pickL(a.descripcion, lang), image: imgUrl(a.imagen),
+    "@type": "Hotel", "@id": url + "#" + a.id, name: a.nombre, description: pickL(a.descripcion, lang), image: [a.imagen, ...(a.galeria || [])].map(imgUrl),
     address: { "@type": "PostalAddress", addressLocality: pickL((DATA.destinos.find(d => d.id === a.ciudad) || {}).nombre, lang) || "Cusco", addressCountry: "PE" },
     ...(a.nivel === "4-estrellas" ? { starRating: { "@type": "Rating", ratingValue: "4" } } : a.nivel === "5-estrellas" ? { starRating: { "@type": "Rating", ratingValue: "5" } } : {})
   } : {
@@ -321,7 +321,7 @@ function pageImages(page){
   if (page.file === "index.html") files.push(...DATA.destinos.slice(0, 6).map(i => i.imagen), ...DATA.experiencias.slice(0, 6).map(i => i.imagen), ...DATA.aliados.map(a => a.imagen));
   if (page.file === "destinos.html") DATA.destinos.forEach(d => files.push(...all(d)));
   if (page.file === "experiencias.html") DATA.experiencias.forEach(e => files.push(...all(e)));
-  if (page.file === "aliados.html") DATA.aliados.forEach(a => files.push(a.imagen));
+  if (page.file === "aliados.html") DATA.aliados.forEach(a => files.push(...all(a)));
   return [...new Set(files)].filter(f => fs.existsSync(path.join(ROOT_DIR, "img", f)));
 }
 const today = new Date().toISOString().slice(0, 10);

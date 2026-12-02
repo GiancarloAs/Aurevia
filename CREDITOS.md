@@ -33,7 +33,7 @@
 | aliado-hotel-05.jpg | Foto de Novotel Cusco enviada por el cliente — permiso de uso por confirmar con el aliado |
 | aliado-hotel-06.jpg | Foto de San Agustín Plaza enviada por el cliente — permiso de uso por confirmar con el aliado |
 | aliado-hotel-07.jpg | Foto de Aranwa Cusco enviada por el cliente — permiso de uso por confirmar con el aliado |
-| aliado-hotel-08.jpg | PENDIENTE |
+| aliado-hotel-08.jpg | Foto de Casa Andina Premium Cusco enviada por el cliente — permiso de uso por confirmar con el aliado |
 | aliado-hotel-09.jpg | Foto de Palacio del Inka enviada por el cliente — permiso de uso por confirmar con el aliado |
 | aliado-hotel-10.jpg | Foto de Belmond Hotel Monasterio enviada por el cliente — permiso de uso por confirmar con el aliado |
 | aliado-tren-01.jpg | PENDIENTE |
@@ -81,3 +81,4 @@
 | aliado-hotel-13.jpg | Foto de Inkaterra Machu Picchu Pueblo enviada por el cliente — permiso de uso por confirmar con el aliado |
 | aliado-tren-08.jpg | Foto de PeruRail enviada por el cliente — permiso de uso por confirmar con el aliado |
 | aliado-tren-09.jpg | Foto de Inca Rail enviada por el cliente — permiso de uso por confirmar con el aliado |
+| aliado-hotel-08-02.jpg | Foto de Casa Andina Premium Cusco enviada por el cliente — permiso de uso por confirmar con el aliado |

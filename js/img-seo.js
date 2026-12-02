@@ -551,14 +551,14 @@ const AUREVIA_IMG_SEO = {
   },
   "aliado-hotel-08.jpg": {
     "alt": {
-      "es": "Hotel Casa Andina Premium en Cusco",
-      "en": "Casa Andina Premium hotel in Cusco",
-      "fr": "Hôtel Casa Andina Premium à Cusco"
+      "es": "Patio colonial de Casa Andina Premium Cusco de noche, con fuente de piedra, sombrillas y balcones de madera",
+      "en": "Colonial courtyard of Casa Andina Premium Cusco at night, with a stone fountain, umbrellas and wooden balconies",
+      "fr": "Patio colonial de la Casa Andina Premium Cusco la nuit, avec fontaine en pierre, parasols et balcons en bois"
     },
     "title": {
-      "es": "Casa Andina Premium, Cusco",
-      "en": "Casa Andina Premium, Cusco",
-      "fr": "Casa Andina Premium, Cusco"
+      "es": "Casa Andina Premium Cusco",
+      "en": "Casa Andina Premium Cusco",
+      "fr": "Casa Andina Premium Cusco"
     },
     "w": 600,
     "h": 600
@@ -1360,5 +1360,19 @@ const AUREVIA_IMG_SEO = {
     },
     "w": 490,
     "h": 490
+  },
+  "aliado-hotel-08-02.jpg": {
+    "alt": {
+      "es": "Terraza en el patio colonial de Casa Andina Premium Cusco con mesas de madera, sombrillas y macetas de geranios bajo balcones",
+      "en": "Terrace in the colonial courtyard of Casa Andina Premium Cusco with wooden tables, umbrellas and geranium pots under balconies",
+      "fr": "Terrasse dans le patio colonial de la Casa Andina Premium Cusco, avec tables en bois, parasols et pots de géraniums sous les balcons"
+    },
+    "title": {
+      "es": "Patio de Casa Andina Premium Cusco",
+      "en": "Casa Andina Premium Cusco courtyard",
+      "fr": "Patio de la Casa Andina Premium Cusco"
+    },
+    "w": 1200,
+    "h": 800
   }
 };

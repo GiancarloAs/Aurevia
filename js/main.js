@@ -214,7 +214,8 @@ function allyCardTemplate(a){
   return `
   <article class="ally-card" data-id="${a.id}">
     <div class="card-media">
-      <img src="${asset(a.imagen)}" alt="${imgAlt(a.imagen, a.nombre)}" width="600" height="600" loading="lazy" decoding="async">
+      <img src="${asset(a.imagen)}" alt="${imgAlt(a.imagen, a.nombre)}" width="600" height="600" loading="lazy" decoding="async">${a.galeria && a.galeria[0] ? `
+      <img class="ally-alt" src="${asset(a.galeria[0])}" alt="${imgAlt(a.galeria[0], a.nombre)}" loading="lazy" decoding="async">` : ""}
       <span class="card-tag">${a.clase ? pick(a.clase) : categoryLabel(a.nivel || a.categoria)}</span>
     </div>
     <div class="card-body">

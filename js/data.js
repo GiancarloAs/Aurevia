@@ -19,6 +19,7 @@
                    La etiqueta sale como franja sobre la foto de la tarjeta y el
                    texto como aviso destacado al inicio de la ficha
      - nivel (solo hoteles): "4-estrellas" | "5-estrellas" | "luxury"  categoría del hotel
+     - galeria (aliados): una segunda foto que aparece al pasar el cursor por la tarjeta
      - ciudad (solo hoteles): id del destino donde está el hotel; su ficha muestra
                    el bloque "Hotel recomendado" con los hoteles de ese destino
      - portadaProvisional: true  la imagen de la tarjeta es un placeholder:
@@ -909,6 +910,7 @@ const AUREVIA_DATA = {
       ciudad: "cusco-ciudad",
       tipo: { es: "Hotel aliado", en: "Partner hotel", fr: "Hôtel partenaire" },
       imagen: "aliado-hotel-08.jpg",
+      galeria: ["aliado-hotel-08-02.jpg"],
       descripcion: {
         es: "Casona colonial con patio central y fuente de piedra, cerca de la Plaza de Armas.",
         en: "A colonial mansion with a central courtyard and stone fountain, near the Plaza de Armas.",
