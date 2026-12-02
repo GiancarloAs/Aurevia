@@ -26,6 +26,7 @@ const SITE = "https://www.aurevia-luxury.com";
 const LANGS = ["es", "en", "fr"];
 const OG_LOCALE = { es: "es_PE", en: "en_US", fr: "fr_FR" };
 const read = f => fs.readFileSync(path.join(ROOT_DIR, f), "utf8");
+const huella = f => require("crypto").createHash("md5").update(fs.readFileSync(path.join(ROOT_DIR, f))).digest("hex").slice(0, 8);
 
 /* ---------- Metadatos de cada página ---------- */
 const PAGES = [
@@ -295,6 +296,8 @@ function build(page, lang){
   });
   // mensaje de WhatsApp en el idioma de la página
   h = h.replace(/(https:\/\/wa\.me\/51978276600\?text=)[^"]*/g, (m, a) => a + encodeURIComponent(t(lang, "whatsapp_msg")));
+  // versión en css/js (?v=huella del archivo) para que los navegadores tomen siempre la última publicada
+  h = h.replace(/((?:src|href)=")((?:css|js)\/[\w.-]+\.(?:css|js))(?:\?v=\w+)?"/g, (m, a, f) => `${a}${f}?v=${huella(f)}"`);
   // rutas a recursos compartidos desde /en/ y /fr/
   if (r) h = h.replace(/(\s(?:src|href)=")(css|js|img)\//g, `$1${r}$2/`);
   return h;
