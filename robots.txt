@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /tools/
+Disallow: /originales/
+
+Sitemap: https://www.aurevia-luxury.com/sitemap.xml
