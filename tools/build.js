@@ -64,9 +64,9 @@ const PAGES = [
       fr: "Expériences de luxe dans les Andes — AUREVIA"
     },
     description: {
-      es: "Boda andina, pedida de mano, luna de miel, Cusco a la Mesa, viajes en familia y desayuno frente al Huaynapicchu: experiencias privadas diseñadas a medida.",
-      en: "Andean wedding, marriage proposal, honeymoon, Cusco at the Table, family trips and breakfast facing Huaynapicchu: private experiences designed around you.",
-      fr: "Mariage andin, demande en mariage, lune de miel, Cusco à table, voyages en famille et petit-déjeuner face au Huaynapicchu : des expériences privées sur mesure."
+      es: "Boda andina, pedida de mano, luna de miel, Cusco a la Mesa, Cusco en familia y desayuno frente al Huaynapicchu: experiencias privadas diseñadas a medida.",
+      en: "Andean wedding, marriage proposal, honeymoon, Cusco at the Table, Cusco with the family and breakfast facing Huaynapicchu: private experiences designed around you.",
+      fr: "Mariage andin, demande en mariage, lune de miel, Cusco à table, Cusco en famille et petit-déjeuner face au Huaynapicchu : des expériences privées sur mesure."
     }
   },
   {

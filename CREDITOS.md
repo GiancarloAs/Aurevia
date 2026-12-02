@@ -25,7 +25,7 @@
 | experiencia-luna-de-miel-01.jpg | Autor por confirmar (foto enviada por el cliente) |
 | experiencia-luna-de-miel-02.jpg | Autor por confirmar (foto enviada por el cliente) |
 | experiencia-cusco-a-la-mesa-01.jpg | Autor por confirmar (foto enviada por el cliente) |
-| experiencia-peru-en-familia-01.jpg | Foto enviada por el cliente — origen y permiso de uso por confirmar (aparecen menores: confirmar autorización de la familia) |
+| experiencia-cusco-en-familia-01.jpg | Foto enviada por el cliente — origen y permiso de uso por confirmar (aparecen menores: confirmar autorización de la familia) |
 | aliado-hotel-01.jpg | PENDIENTE |
 | aliado-hotel-02.jpg | PENDIENTE |
 | aliado-hotel-03.jpg | PENDIENTE |
@@ -69,13 +69,13 @@
 | experiencia-luna-de-miel-05.jpg | Foto de Aranwa Sacred Valley enviada por el cliente — permiso de uso por confirmar con el aliado |
 | experiencia-luna-de-miel-06.jpg | Foto enviada por el cliente — origen y permiso de uso por confirmar |
 | experiencia-luna-de-miel-07.jpg | Foto enviada por el cliente — origen y permiso de uso por confirmar |
-| experiencia-peru-en-familia-02.jpg | Foto enviada por el cliente — origen y permiso de uso por confirmar (aparecen menores: confirmar autorización de la familia) |
-| experiencia-peru-en-familia-03.jpg | Foto enviada por el cliente — origen y permiso de uso por confirmar |
-| experiencia-peru-en-familia-04.jpg | Foto enviada por el cliente — origen y permiso de uso por confirmar |
-| experiencia-peru-en-familia-05.jpg | Foto enviada por el cliente — origen y permiso de uso por confirmar |
-| experiencia-peru-en-familia-06.jpg | Foto enviada por el cliente — origen y permiso de uso por confirmar |
-| experiencia-peru-en-familia-07.jpg | Foto enviada por el cliente — origen y permiso de uso por confirmar |
-| experiencia-peru-en-familia-08.jpg | Instagram @marquezvillegas — permiso de uso por confirmar |
+| experiencia-cusco-en-familia-02.jpg | Foto enviada por el cliente — origen y permiso de uso por confirmar (aparecen menores: confirmar autorización de la familia) |
+| experiencia-cusco-en-familia-03.jpg | Foto enviada por el cliente — origen y permiso de uso por confirmar |
+| experiencia-cusco-en-familia-04.jpg | Foto enviada por el cliente — origen y permiso de uso por confirmar |
+| experiencia-cusco-en-familia-05.jpg | Foto enviada por el cliente — origen y permiso de uso por confirmar |
+| experiencia-cusco-en-familia-06.jpg | Foto enviada por el cliente — origen y permiso de uso por confirmar |
+| experiencia-cusco-en-familia-07.jpg | Foto enviada por el cliente — origen y permiso de uso por confirmar |
+| experiencia-cusco-en-familia-08.jpg | Instagram @marquezvillegas — permiso de uso por confirmar |
 | aliado-hotel-11.jpg | Foto de Aranwa Sacred Valley enviada por el cliente — permiso de uso por confirmar con el aliado |
 | aliado-hotel-12.jpg | Foto de Tambo del Inka enviada por el cliente — permiso de uso por confirmar con el aliado |
 | aliado-hotel-13.jpg | Foto de Inkaterra Machu Picchu Pueblo enviada por el cliente — permiso de uso por confirmar con el aliado |

@@ -432,16 +432,16 @@ const AUREVIA_IMG_SEO = {
       "fr": "Déjeuner sur une terrasse face aux montagnes de la Vallée Sacrée."
     }
   },
-  "experiencia-peru-en-familia-01.jpg": {
+  "experiencia-cusco-en-familia-01.jpg": {
     "alt": {
       "es": "Familia con dos niños vestidos de blanco junto a una llama y alpacas, con montañas andinas de fondo",
       "en": "Family with two children dressed in white beside a llama and alpacas, with Andean mountains behind",
       "fr": "Famille avec deux enfants vêtus de blanc près d'un lama et d'alpagas, montagnes andines en arrière-plan"
     },
     "title": {
-      "es": "Perú en familia",
-      "en": "Peru with the family",
-      "fr": "Le Pérou en famille"
+      "es": "Cusco en familia",
+      "en": "Cusco with the family",
+      "fr": "Cusco en famille"
     },
     "w": 736,
     "h": 920,
@@ -1158,7 +1158,7 @@ const AUREVIA_IMG_SEO = {
       "fr": "De retour à Cusco, une cuisine d'auteur avec les lumières de la ville en toile de fond."
     }
   },
-  "experiencia-peru-en-familia-02.jpg": {
+  "experiencia-cusco-en-familia-02.jpg": {
     "alt": {
       "es": "Padres e hijos acariciando a una alpaca y una llama en un mirador de los Andes",
       "en": "Parents and children petting an alpaca and a llama at an Andean viewpoint",
@@ -1177,7 +1177,7 @@ const AUREVIA_IMG_SEO = {
       "fr": "L'un de ces moments dont les enfants se souviennent des années plus tard."
     }
   },
-  "experiencia-peru-en-familia-03.jpg": {
+  "experiencia-cusco-en-familia-03.jpg": {
     "alt": {
       "es": "Dos personas remando en un kayak amarillo sobre una laguna andina de aguas azules, bajo un cielo con nubes",
       "en": "Two people paddling a yellow kayak on a blue Andean lake under a cloudy sky",
@@ -1196,7 +1196,7 @@ const AUREVIA_IMG_SEO = {
       "fr": "Pagayer au calme entre les montagnes, à quelques minutes de Chinchero."
     }
   },
-  "experiencia-peru-en-familia-04.jpg": {
+  "experiencia-cusco-en-familia-04.jpg": {
     "alt": {
       "es": "Picnic sobre mantas andinas de colores bajo un toldo de tela tejida, con montañas nevadas de fondo",
       "en": "Picnic on colorful Andean blankets under a woven fabric canopy, with snowy mountains behind",
@@ -1215,7 +1215,7 @@ const AUREVIA_IMG_SEO = {
       "fr": "Couvertures tissées, produits locaux et sommets enneigés en toile de fond."
     }
   },
-  "experiencia-peru-en-familia-05.jpg": {
+  "experiencia-cusco-en-familia-05.jpg": {
     "alt": {
       "es": "Picnic con flores, frutas y cojines sobre mantas andinas en la meseta, bajo un cielo despejado",
       "en": "Picnic with flowers, fruit and cushions on Andean blankets on the plateau, under a clear sky",
@@ -1234,7 +1234,7 @@ const AUREVIA_IMG_SEO = {
       "fr": "Nous l'installons avant votre arrivée : il ne reste qu'à s'asseoir et profiter."
     }
   },
-  "experiencia-peru-en-familia-06.jpg": {
+  "experiencia-cusco-en-familia-06.jpg": {
     "alt": {
       "es": "Sillas de playa con telas andinas y una mesa de madera sobre el pasto, frente a una laguna rodeada de montañas",
       "en": "Deck chairs with Andean fabrics and a wooden table on the grass, facing a lake ringed by mountains",
@@ -1253,7 +1253,7 @@ const AUREVIA_IMG_SEO = {
       "fr": "Des chaises, de l'ombre et le lac devant soi pour se reposer après le kayak."
     }
   },
-  "experiencia-peru-en-familia-07.jpg": {
+  "experiencia-cusco-en-familia-07.jpg": {
     "alt": {
       "es": "Dos cuatrimotos con sus conductores con casco a orillas de una laguna andina",
       "en": "Two quad bikes with helmeted riders on the shore of an Andean lake",
@@ -1272,7 +1272,7 @@ const AUREVIA_IMG_SEO = {
       "fr": "Pour les plus grands du groupe : une balade en quad le long de la rive."
     }
   },
-  "experiencia-peru-en-familia-08.jpg": {
+  "experiencia-cusco-en-familia-08.jpg": {
     "alt": {
       "es": "Dos viajeros en cuatrimotos sobre un camino de tierra en los Andes, bajo un cielo nublado",
       "en": "Two travelers on quad bikes on a dirt road in the Andes, under a cloudy sky",

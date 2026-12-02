@@ -755,27 +755,27 @@ const AUREVIA_DATA = {
       }
     },
     {
-      id: "peru-en-familia",
-      imagen: "experiencia-peru-en-familia-01.jpg",
+      id: "cusco-en-familia",
+      imagen: "experiencia-cusco-en-familia-01.jpg",
       galeria: [
-        "experiencia-peru-en-familia-02.jpg",
-        "experiencia-peru-en-familia-03.jpg",
-        "experiencia-peru-en-familia-06.jpg",
-        "experiencia-peru-en-familia-04.jpg",
-        "experiencia-peru-en-familia-05.jpg",
-        "experiencia-peru-en-familia-07.jpg",
-        "experiencia-peru-en-familia-08.jpg",
+        "experiencia-cusco-en-familia-02.jpg",
+        "experiencia-cusco-en-familia-03.jpg",
+        "experiencia-cusco-en-familia-06.jpg",
+        "experiencia-cusco-en-familia-04.jpg",
+        "experiencia-cusco-en-familia-05.jpg",
+        "experiencia-cusco-en-familia-07.jpg",
+        "experiencia-cusco-en-familia-08.jpg",
         "destino-machu-picchu-01.jpg",
         "destino-cusco-ciudad-02.jpg"
       ],
       categoria: "viaje",
-      duracion: { es: "8 días / 7 noches", en: "8 days / 7 nights", fr: "8 jours / 7 nuits" },
+      duracion: { es: "6 días / 5 noches", en: "6 days / 5 nights", fr: "6 jours / 5 nuits" },
       grupo: { es: "Viaje privado", en: "Private journey", fr: "Voyage privé" },
-      nombre: { es: "Perú en Familia", en: "Peru with the Family", fr: "Le Pérou en famille" },
+      nombre: { es: "Cusco en Familia", en: "Cusco with the Family", fr: "Cusco en famille" },
       ruta: {
-        es: "Lima · Valle Sagrado · Laguna Piuray · Machu Picchu · Huaynapicchu · Cusco · Circuito Mágico del Agua",
-        en: "Lima · Sacred Valley · Piuray Lake · Machu Picchu · Huaynapicchu · Cusco · Magic Water Circuit",
-        fr: "Lima · Vallée Sacrée · Lac Piuray · Machu Picchu · Huaynapicchu · Cusco · Circuit magique de l'eau"
+        es: "Valle Sagrado · Laguna Piuray · Machu Picchu · Huaynapicchu · Cusco",
+        en: "Sacred Valley · Piuray Lake · Machu Picchu · Huaynapicchu · Cusco",
+        fr: "Vallée Sacrée · Lac Piuray · Machu Picchu · Huaynapicchu · Cusco"
       },
       resumen: {
         es: "Un viaje pensado para que grandes y chicos lo disfruten por igual: kayak en la laguna Piuray, picnic entre montañas y Machu Picchu a un ritmo cómodo.",
@@ -783,9 +783,9 @@ const AUREVIA_DATA = {
         fr: "Un voyage pensé pour que petits et grands en profitent autant : kayak sur le lac Piuray, pique-nique entre les montagnes et Machu Picchu à un rythme confortable."
       },
       descripcion: {
-        es: "Un itinerario con el ritmo de una familia: actividades al aire libre, trayectos cortos y tiempo para descansar, sin dejar fuera lo esencial del Perú.",
-        en: "An itinerary at a family's pace: outdoor activities, short transfers and time to rest, without leaving out the essentials of Peru.",
-        fr: "Un itinéraire au rythme d'une famille : activités en plein air, trajets courts et du temps pour se reposer, sans renoncer à l'essentiel du Pérou."
+        es: "Un itinerario por Cusco con el ritmo de una familia: actividades al aire libre, trayectos cortos y tiempo para descansar, sin dejar fuera el Valle Sagrado ni Machu Picchu.",
+        en: "A Cusco itinerary at a family's pace: outdoor activities, short transfers and time to rest, without leaving out the Sacred Valley or Machu Picchu.",
+        fr: "Un itinéraire à Cusco au rythme d'une famille : activités en plein air, trajets courts et du temps pour se reposer, sans renoncer à la Vallée Sacrée ni au Machu Picchu."
       },
       incluye: {
         es: ["Guía privado", "Traslados", "Alojamiento", "Entradas"],
@@ -794,66 +794,51 @@ const AUREVIA_DATA = {
       },
       itinerario: {
         es: [
-          ["Día 1 · Lima", "Llegada, traslado y primera tarde tranquila en la ciudad."],
+          ["Día 1 · Llegada al Valle Sagrado", "Recepción en el aeropuerto de Cusco y traslado directo al valle, más bajo, para aclimatarse con una tarde tranquila."],
+          ["Día 2 · Laguna Piuray", "Kayak en la laguna, picnic entre montañas y, para los mayores, un paseo en cuatrimoto."],
           [
-            "Días 2 y 3 · Valle Sagrado y laguna Piuray",
-            "Vuelo a Cusco y bajada directa al valle, más bajo, para aclimatarse. Al día siguiente, kayak en la laguna Piuray, picnic entre montañas y, para los mayores, un paseo en cuatrimoto."
-          ],
-          [
-            "Días 4 y 5 · Machu Picchu",
+            "Días 3 y 4 · Machu Picchu",
             "Tren desde Ollantaytambo y visita guiada a la ciudadela. Subida al Huaynapicchu opcional, según la edad de los viajeros."
           ],
-          ["Día 6 · Cusco", "Un recorrido por la ciudad pensado para niños, ya aclimatados."],
-          ["Día 7 · Lima", "Regreso a Lima y noche en el Circuito Mágico del Agua."],
-          ["Día 8 · Regreso", "Traslado al aeropuerto y vuelo de retorno."]
+          ["Día 5 · Cusco", "Un recorrido por la ciudad pensado para niños, ya aclimatados."],
+          ["Día 6 · Regreso", "Traslado al aeropuerto de Cusco y vuelo de retorno."]
         ],
         en: [
-          ["Day 1 · Lima", "Arrival, transfer and a relaxed first afternoon in the city."],
+          ["Day 1 · Arrival in the Sacred Valley", "Welcome at Cusco airport and a direct transfer down to the lower valley to acclimatize with a relaxed afternoon."],
+          ["Day 2 · Piuray Lake", "Kayaking on the lake, a picnic among the mountains and, for the older ones, a quad-bike ride."],
           [
-            "Days 2–3 · Sacred Valley & Piuray Lake",
-            "Flight to Cusco and straight down to the lower valley to acclimatize. The next day, kayaking on Piuray Lake, a picnic among the mountains and, for the older ones, a quad-bike ride."
-          ],
-          [
-            "Days 4–5 · Machu Picchu",
+            "Days 3–4 · Machu Picchu",
             "Train from Ollantaytambo and a guided visit to the citadel. Optional Huaynapicchu climb, depending on the travelers' ages."
           ],
-          ["Day 6 · Cusco", "A kid-friendly tour of the city, now acclimatized."],
-          ["Day 7 · Lima", "Return to Lima and an evening at the Magic Water Circuit."],
-          ["Day 8 · Departure", "Airport transfer and return flight."]
+          ["Day 5 · Cusco", "A kid-friendly tour of the city, now acclimatized."],
+          ["Day 6 · Departure", "Transfer to Cusco airport and return flight."]
         ],
         fr: [
-          ["Jour 1 · Lima", "Arrivée, transfert et premier après-midi tranquille en ville."],
+          ["Jour 1 · Arrivée dans la Vallée Sacrée", "Accueil à l'aéroport de Cusco et transfert direct vers la vallée, plus basse, pour s'acclimater lors d'un après-midi tranquille."],
+          ["Jour 2 · Lac Piuray", "Kayak sur le lac, pique-nique entre les montagnes et, pour les plus grands, une balade en quad."],
           [
-            "Jours 2 et 3 · Vallée Sacrée et lac Piuray",
-            "Vol vers Cusco puis descente directe vers la vallée, plus basse, pour s'acclimater. Le lendemain, kayak sur le lac Piuray, pique-nique entre les montagnes et, pour les plus grands, une balade en quad."
-          ],
-          [
-            "Jours 4 et 5 · Machu Picchu",
+            "Jours 3 et 4 · Machu Picchu",
             "Train depuis Ollantaytambo et visite guidée de la citadelle. Ascension du Huaynapicchu en option, selon l'âge des voyageurs."
           ],
-          ["Jour 6 · Cusco", "Une visite de la ville pensée pour les enfants, une fois acclimatés."],
-          ["Jour 7 · Lima", "Retour à Lima et soirée au Circuit magique de l'eau."],
-          ["Jour 8 · Retour", "Transfert à l'aéroport et vol retour."]
+          ["Jour 5 · Cusco", "Une visite de la ville pensée pour les enfants, une fois acclimatés."],
+          ["Jour 6 · Retour", "Transfert à l'aéroport de Cusco et vol retour."]
         ]
       },
       consejos: {
         es: [
           "Lleva el pasaporte físico de cada viajero, incluidos los niños: es obligatorio para ingresar a Machu Picchu.",
           "La subida al Huaynapicchu tiene restricción de edad y cupos limitados; la confirmamos según las edades del grupo.",
-          "Se duerme primero en el Valle Sagrado, más bajo que Cusco, y el primer día allí no tiene actividades exigentes: así todos se aclimatan.",
-          "El Circuito Mágico del Agua no abre todos los días: ajustamos la noche en Lima a su horario."
+          "Se duerme primero en el Valle Sagrado, más bajo que Cusco, y el primer día allí no tiene actividades exigentes: así todos se aclimatan."
         ],
         en: [
           "Bring every traveler's physical passport, children included: it's required to enter Machu Picchu.",
           "The Huaynapicchu climb has an age restriction and limited spaces; we confirm it based on the group's ages.",
-          "The first nights are in the Sacred Valley, lower than Cusco, and the first day there has no demanding activities: that way everyone acclimatizes.",
-          "The Magic Water Circuit isn't open every day: we fit the Lima evening to its schedule."
+          "The first nights are in the Sacred Valley, lower than Cusco, and the first day there has no demanding activities: that way everyone acclimatizes."
         ],
         fr: [
           "Emportez le passeport original de chaque voyageur, enfants compris : il est obligatoire pour entrer au Machu Picchu.",
           "L'ascension du Huaynapicchu est soumise à une limite d'âge et à des places limitées ; nous la confirmons selon l'âge des membres du groupe.",
-          "Les premières nuits se passent dans la Vallée Sacrée, plus basse que Cusco, et la première journée n'y comporte aucune activité exigeante : ainsi, tout le monde s'acclimate.",
-          "Le Circuit magique de l'eau n'ouvre pas tous les jours : nous adaptons la soirée à Lima à ses horaires."
+          "Les premières nuits se passent dans la Vallée Sacrée, plus basse que Cusco, et la première journée n'y comporte aucune activité exigeante : ainsi, tout le monde s'acclimate."
         ]
       }
     }
