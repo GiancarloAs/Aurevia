@@ -622,8 +622,12 @@ section{ padding-block:clamp(3.5rem, 7vw, 6.5rem); position:relative; }
 /* Cabecera en pantallas medianas: los textos en francés/inglés son más largos,
    así que se compacta el menú y, por debajo de 920px, pasa al menú desplegable */
 .main-nav a, .header-actions .btn{ white-space:nowrap; }
+/* espacio mínimo garantizado entre logo, menú y selector de idioma */
+.site-header .container{ gap:clamp(1rem, 2.4vw, 2.5rem); }
+@media (min-width: 921px){
+  .main-nav{ gap:clamp(1rem, 1.7vw, 2.1rem); }
+}
 @media (min-width: 921px) and (max-width: 1240px){
-  .main-nav{ gap:1.15rem; }
   .main-nav a{ font-size:.85rem; }
   .header-actions{ gap:.7rem; }
   .header-actions .btn{ padding:.65rem 1rem; }
