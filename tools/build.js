@@ -83,7 +83,7 @@ const PAGES = [
     }
   },
   {
-    file: "sobre-nosotros.html", og: "nosotros-equipo-01.jpg", type: "AboutPage", crumb: "nav_nosotros",
+    file: "sobre-nosotros.html", og: "destino-cusco-ciudad-01.jpg", type: "AboutPage", crumb: "nav_nosotros",
     title: {
       es: "Sobre nosotros — AUREVIA Luxury Travel Concierge",
       en: "About us — AUREVIA Luxury Travel Concierge",

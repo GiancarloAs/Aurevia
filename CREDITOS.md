@@ -42,8 +42,6 @@
 | celebracion-aniversarios-01.jpg | PENDIENTE |
 | celebracion-retiros-empresa-01.jpg | PENDIENTE |
 | celebracion-familiares-01.jpg | PENDIENTE |
-| nosotros-equipo-01.jpg | PENDIENTE |
-| nosotros-fundadores-01.jpg | PENDIENTE |
 | destino-cusco-ciudad-03.jpg | Autor por confirmar (foto enviada por el cliente) |
 | destino-cusco-ciudad-04.jpg | Autor por confirmar (foto enviada por el cliente) |
 | destino-valle-sagrado-05.jpg | Autor por confirmar (foto enviada por el cliente) |

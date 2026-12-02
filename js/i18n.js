@@ -9,6 +9,9 @@ const AUREVIA_LANGS = ["es", "en", "fr"];
 
 const UI_STRINGS = {
   es: {
+    trust_1: "Guías certificados y transporte verificado",
+    trust_2: "Un solo contacto de principio a fin",
+    trust_3: "Alianzas directas con hoteles y comunidades",
     nav_inicio: "Inicio",
     nav_destinos: "Destinos",
     nav_experiencias: "Experiencias",
@@ -145,6 +148,9 @@ const UI_STRINGS = {
     altitud_unidad: "m s.n.m."
   },
   en: {
+    trust_1: "Certified guides and verified transport",
+    trust_2: "A single point of contact from start to finish",
+    trust_3: "Direct partnerships with hotels and communities",
     nav_inicio: "Home",
     nav_destinos: "Destinations",
     nav_experiencias: "Experiences",
@@ -281,6 +287,9 @@ const UI_STRINGS = {
     altitud_unidad: "m a.s.l."
   },
   fr: {
+    trust_1: "Guides certifiés et transport vérifié",
+    trust_2: "Un interlocuteur unique du début à la fin",
+    trust_3: "Partenariats directs avec hôtels et communautés",
     nav_inicio: "Accueil",
     nav_destinos: "Destinations",
     nav_experiencias: "Expériences",

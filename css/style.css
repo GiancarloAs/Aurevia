@@ -653,3 +653,37 @@ section{ padding-block:clamp(3.5rem, 7vw, 6.5rem); position:relative; }
 /* Aliados con segunda foto: aparece suavemente al pasar el cursor por la tarjeta */
 .card-media .ally-alt{ position:absolute; inset:0; opacity:0; transition:opacity .6s var(--ease-out), transform 1.2s var(--ease-out); }
 @media (hover:hover){ .ally-card:hover .card-media .ally-alt{ opacity:1; } }
+
+/* Bloque de confianza (en lugar de foto en "Sobre nosotros" y en la home) */
+.trust-visual{
+  aspect-ratio:4/5; display:flex; flex-direction:column; align-items:center; justify-content:center;
+  gap:2.2rem; padding:2.5rem 2rem; background:var(--c-ivory, #f6f3ee); color:var(--c-black);
+  border:1px solid var(--c-line);
+}
+.trust-visual.is-dark{ background:transparent; color:#fff; border-color:rgba(255,255,255,.18); }
+.tv-emblem{ width:min(62%, 260px); height:auto; overflow:visible; }
+.tv-emblem *{ fill:none; stroke:currentColor; }
+.tv-ring{ stroke-width:1; stroke-dasharray:2 7; opacity:.55; transform-origin:100px 100px; animation:tv-spin 60s linear infinite; }
+.tv-ring-in{ stroke-width:1; opacity:.3; }
+.tv-ticks{ stroke-width:1.4; opacity:.7; }
+.tv-draw{ stroke-width:2.2; stroke-linejoin:round; stroke-linecap:round; stroke-dasharray:320; stroke-dashoffset:320; animation:tv-draw 2.4s var(--ease-out, ease-out) .3s forwards; }
+.tv-d2{ animation-delay:1.5s; animation-duration:1s; }
+.tv-points{ list-style:none; margin:0; padding:0; display:grid; gap:.9rem; width:100%; max-width:320px; }
+.tv-points li{ display:flex; align-items:center; gap:.8rem; font-size:.92rem; line-height:1.35;
+  opacity:0; transform:translateY(8px); animation:tv-up .7s var(--ease-out, ease-out) forwards; }
+.tv-points li:nth-child(1){ animation-delay:2.1s; } .tv-points li:nth-child(2){ animation-delay:2.35s; } .tv-points li:nth-child(3){ animation-delay:2.6s; }
+.tv-ic{ flex:none; width:38px; height:38px; display:inline-flex; align-items:center; justify-content:center;
+  border:1px solid currentColor; border-radius:50%; opacity:.9; }
+.tv-ic svg{ width:18px; height:18px; }
+.trust-visual.is-dark .tv-points li{ color:rgba(255,255,255,.88); }
+@keyframes tv-spin{ to{ transform:rotate(360deg); } }
+@keyframes tv-draw{ to{ stroke-dashoffset:0; } }
+@keyframes tv-up{ to{ opacity:1; transform:none; } }
+@media (prefers-reduced-motion: reduce){
+  .tv-ring{ animation:none; } .tv-draw{ animation:none; stroke-dashoffset:0; }
+  .tv-points li{ animation:none; opacity:1; transform:none; }
+}
+@media (max-width: 980px){ .trust-visual{ aspect-ratio:auto; padding:2.5rem 1.5rem; } }
+/* la animación arranca cuando el bloque entra en pantalla (clase is-in de las animaciones de entrada) */
+.trust-visual.reveal:not(.is-in) .tv-draw,
+.trust-visual.reveal:not(.is-in) .tv-points li{ animation-play-state:paused; }

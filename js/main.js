@@ -522,7 +522,7 @@ function initModal(){
 /* ---------- 5a. Animaciones de entrada al hacer scroll ----------
    Los elementos aparecen con un desplazamiento suave la primera vez que entran en pantalla.
    Sin JavaScript o con "reducir movimiento" activado, todo se ve normal desde el inicio. */
-const REVEAL_SEL = ".hero-content > *, .page-hero .container > *, .section-head, .center-head, .card, .ally-card, .ally, .split > *, .value-item, .contact-info, #contact-form, .celebration-carousel, .footer-grid > *";
+const REVEAL_SEL = ".trust-visual, .hero-content > *, .page-hero .container > *, .section-head, .center-head, .card, .ally-card, .ally, .split > *, .value-item, .contact-info, #contact-form, .celebration-carousel, .footer-grid > *";
 let REVEAL_IO = null;
 let REVEAL_INSTANT = false;
 
@@ -791,6 +791,13 @@ function initCelebrationCarousel(){
   sync(); start();
 }
 
+/* ---------- Iconos de los bloques de confianza ---------- */
+function initDataIcons(){
+  document.querySelectorAll("[data-icon]").forEach(el => {
+    if (!el.firstChild && ICONS[el.dataset.icon]) el.innerHTML = ICONS[el.dataset.icon];
+  });
+}
+
 /* ---------- Init ---------- */
 document.addEventListener("DOMContentLoaded", () => {
   applyLang();
@@ -802,6 +809,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initContactForm();
   initFooterYear();
   initWhatsappFloat();
+  initDataIcons();
   initCelebrationCarousel();
   initReveal();
 });

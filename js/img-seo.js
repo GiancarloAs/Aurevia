@@ -675,34 +675,6 @@ const AUREVIA_IMG_SEO = {
     "w": 1600,
     "h": 900
   },
-  "nosotros-equipo-01.jpg": {
-    "alt": {
-      "es": "Guía local de AUREVIA acompañando a un viajero en el Valle Sagrado",
-      "en": "AUREVIA local guide accompanying a traveler in the Sacred Valley",
-      "fr": "Guide local d'AUREVIA accompagnant un voyageur dans la Vallée Sacrée"
-    },
-    "title": {
-      "es": "Guía de AUREVIA con viajero",
-      "en": "AUREVIA guide with a traveler",
-      "fr": "Guide AUREVIA avec un voyageur"
-    },
-    "w": 1000,
-    "h": 1250
-  },
-  "nosotros-fundadores-01.jpg": {
-    "alt": {
-      "es": "Equipo de AUREVIA planificando un itinerario de viaje",
-      "en": "AUREVIA team planning a travel itinerary",
-      "fr": "L'équipe AUREVIA préparant un itinéraire de voyage"
-    },
-    "title": {
-      "es": "Equipo AUREVIA planificando un itinerario",
-      "en": "AUREVIA team planning an itinerary",
-      "fr": "L'équipe AUREVIA prépare un itinéraire"
-    },
-    "w": 1000,
-    "h": 1250
-  },
   "destino-cusco-ciudad-03.jpg": {
     "alt": {
       "es": "Muros incas de piedra en zigzag de Sacsayhuamán sobre una explanada de césped, con montañas al fondo",
