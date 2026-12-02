@@ -278,10 +278,10 @@ function build(page, lang){
   // textos de la interfaz
   h = h.replace(/(<(\w+)\b[^>]*\sdata-i18n="([^"]+)"[^>]*>)([^<]*)(<\/\2>)/g, (m, open, tag, key, txt, close) => open + esc(t(lang, key)).replace(/&quot;/g, '"') + close);
   h = h.replace(/(<[^>]*\sdata-i18n-aria="([^"]+)"[^>]*>)/g, (m, tagTxt, key) => tagTxt.replace(/aria-label="[^"]*"/, `aria-label="${esc(t(lang, key))}"`));
-  h = h.replace(/(<img\b[^>]*\sdata-i18n-alt="([^"]+)"[^>]*>)/g, (m, tagTxt, key) => tagTxt.replace(/alt="[^"]*"/, `alt="${esc(t(lang, key))}"`));
+  h = h.replace(/(<img\b[^>]*\sdata-i18n-alt="([^"]+)"[^>]*>)/g, (m, tagTxt, key) => tagTxt.replace(/\salt="[^"]*"/, ` alt="${esc(t(lang, key))}"`));
   h = h.replace(/<img\b[^>]*\sdata-seo-alt\b[^>]*>/g, tagTxt => {
     const f = (tagTxt.match(/src="([^"]+)"/) || [])[1].split("/").pop();
-    return SEO[f] ? tagTxt.replace(/alt="[^"]*"/, `alt="${esc(SEO[f].alt[lang] || SEO[f].alt.es)}"`) : tagTxt;
+    return SEO[f] ? tagTxt.replace(/\salt="[^"]*"/, ` alt="${esc(SEO[f].alt[lang] || SEO[f].alt.es)}"`) : tagTxt;
   });
   // tarjetas ya escritas en el HTML
   h = h.replace(/(<div class="[^"]*" id="([\w-]+)">)<!--pre-->[\s\S]*?<!--\/pre-->/g, (m, open, id) => open + "<!--pre-->" + prerender(id, lang) + "<!--/pre-->");
